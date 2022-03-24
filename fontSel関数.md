@@ -1,0 +1,10 @@
+テキトーなフォントを、win/mac自動認識して設定してくれる関数。
+fontSel()を実行すると、OSに合わせてフォントを「fontA」に格納してくれる。
+
+ベースは有志が作った関数「fontregisterer関数」がコア。というかmacはこれがないと日本語が豆腐になるんですよね...。
+#https://ill-identified.hatenablog.com/entry/2020/10/03/200618
+このページが超面白い。日本語入力に苦悩するRユーザー必見。
+
+なお、現在のバージョンをRで使いたい場合は、R上で
+source("https://raw.githubusercontent.com/dipperGit/fontSel/br1_fontSel/fontSel.R", encoding="UTF-8")
+
