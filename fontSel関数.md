@@ -2,7 +2,9 @@
 
 ・使い方
 R起動中に、
+
 source("https://raw.githubusercontent.com/dipperGit/fontSel/br1_fontSel/fontSel.R", encoding="UTF-8")
+
 を実行したのち、
 fontSel()を実行すると、OSに合わせてフォントを「fontA」に格納してくれる。
 
